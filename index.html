@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bPWuZo7IxGyywxblDMXsXhFbHfn2nqtx/sDIbgAgoY4=' 'sha256-QFsN6Ozd58I7Ppi5mkhAsIhP3doVqJRrl53RUmIlCSY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action https://api.web3forms.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bPWuZo7IxGyywxblDMXsXhFbHfn2nqtx/sDIbgAgoY4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action https://api.web3forms.com">
 <script>try{if(self!==top){document.documentElement.style.visibility="hidden";top.location=String(self.location);}}catch(e){document.documentElement.style.visibility="hidden";}</script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -632,6 +632,7 @@ html,body{overflow-x:clip}
         <a href="coeficientes.html">Coeficientes</a>
         <a href="investigadores.html">Investigadores</a>
         <a href="preguntas-frecuentes.html">Preguntas frecuentes</a>
+        <a href="glosario.html">Glosario</a>
       </div>
       <div class="nav-herramientas">
         <span class="nav-herramientas-rotulo">Herramientas</span>
@@ -736,7 +737,7 @@ html,body{overflow-x:clip}
             <div class="footer-brand-sub">Herramienta SUMECO · 2026</div>
           </div>
         </div>
-        <p class="footer-text">Aporte abierto del grupo de investigación SUMECO para entender el modelo de medición de la investigación colombiana. De libre consulta y uso para cualquier grupo de investigación de la UNAD y demás instituciones del SNCTeI. Se actualiza con cada convocatoria oficial.</p>
+        <p class="footer-text">Aporte abierto del grupo de investigación SUMECO para entender el modelo de medición de la investigación colombiana. De libre consulta y uso para cualquier grupo de investigación de la UNAD y demás instituciones del <abbr title="Sistema Nacional de Ciencia, Tecnología e Innovación">SNCTeI</abbr>. Se actualiza con cada convocatoria oficial.</p>
       </div>
       <div class="footer-col">
         <h4>Fuente oficial</h4>
@@ -783,98 +784,7 @@ html,body{overflow-x:clip}
 <button class="to-top" aria-label="Volver arriba" title="Volver arriba">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
 </button>
-<script>
-function filterByDim(dim) {
-  window.open('productos.html?dim=' + dim, '_blank');
-}
-(function(){
-  var toggle = document.querySelector('.nav-toggle');
-  var links = document.getElementById('navLinks');
-  if (toggle && links) {
-    toggle.addEventListener('click', function(){
-      var open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    links.querySelectorAll('a').forEach(function(a){
-      a.addEventListener('click', function(){
-        links.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-  }
 
-  var navMap = {};
-  document.querySelectorAll('.nav-links a[href^="#"]').forEach(function(a){
-    var id = a.getAttribute('href').slice(1);
-    if (id) navMap[id] = a;
-  });
-  var sections = Object.keys(navMap)
-    .map(function(id){ return document.getElementById(id); })
-    .filter(Boolean);
-  if ('IntersectionObserver' in window && sections.length) {
-    var spy = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) {
-          Object.keys(navMap).forEach(function(k){ navMap[k].classList.remove('active'); });
-          if (navMap[e.target.id]) navMap[e.target.id].classList.add('active');
-        }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
-    sections.forEach(function(s){ spy.observe(s); });
-  }
-
-  var toTop = document.querySelector('.to-top');
-  if (toTop) {
-    var onScroll = function(){
-      if (window.scrollY > 600) toTop.classList.add('show');
-      else toTop.classList.remove('show');
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    toTop.addEventListener('click', function(){
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-    });
-  }
-})();
-(function(){
-  function fallbackCopy(text, done){
-    try {
-      var ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.focus(); ta.select();
-      document.execCommand('copy');
-      document.body.removeChild(ta);
-      done();
-    } catch (e) {}
-  }
-  document.querySelectorAll('.cite-copy').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var box = btn.closest('.cite-box');
-      var el = box ? box.querySelector('.cite-text') : null;
-      var cite = el ? el.textContent.replace(/\s+/g, ' ').trim() : '';
-      if (!cite) return;
-      var done = function(){
-        var prev = btn.getAttribute('data-label') || btn.textContent;
-        btn.setAttribute('data-label', prev);
-        btn.textContent = '¡Copiado!';
-        btn.classList.add('copied');
-        setTimeout(function(){
-          btn.textContent = btn.getAttribute('data-label');
-          btn.classList.remove('copied');
-        }, 2000);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(cite).then(done, function(){ fallbackCopy(cite, done); });
-      } else {
-        fallbackCopy(cite, done);
-      }
-    });
-  });
-})();
-</script>
+<script src="assets/comun.js" defer></script>
 </body>
 </html>
