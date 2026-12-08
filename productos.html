@@ -2,7 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action https://api.web3forms.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bPWuZo7IxGyywxblDMXsXhFbHfn2nqtx/sDIbgAgoY4=' 'sha256-Vv4G2Kb665gS2yhWlJZPQ5fg5fRj27bd1OP/InFtznU=' 'sha256-yuely3zBzxe1rZC1Q/sKKUh6SGB5bDWH5aHO6oBZfxw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action https://api.web3forms.com">
+<script>try{if(self!==top){document.documentElement.style.visibility="hidden";top.location=String(self.location);}}catch(e){document.documentElement.style.visibility="hidden";}</script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Ranking completo de los 170 productos del modelo de medición Minciencias 2024-2026. Herramienta del grupo SUMECO, UNAD.">
@@ -74,15 +75,15 @@ h1 em,h2 em,h3 em,h4 em,.inv-name em,.linea-name em{font-style:normal}
 .topbar{position:sticky;top:0;z-index:50;background:var(--papel);border-bottom:2px solid var(--linea)}
 .topbar-inner{max-width:var(--ancho);margin:0 auto;padding:12px var(--margen);display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo-wrap{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
-.logo-img{width:44px;height:44px;object-fit:contain}
-.logo-title{font-weight:900;font-size:16px;text-transform:uppercase;letter-spacing:.01em;line-height:1.1}
-.logo-sub{font-size:12px;font-weight:500;color:var(--tinta-suave)}
+.logo-img{width:58px;height:58px;object-fit:contain}
+.logo-title{font-weight:900;font-size:20px;text-transform:uppercase;letter-spacing:.01em;line-height:1.1}
+.logo-sub{font-size:14px;font-weight:500;color:var(--tinta-suave)}
 .nav-links{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
 .nav-herramientas{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
-.nav-herramientas a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:2px solid var(--tinta);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;background:var(--papel)}
+.nav-herramientas a{display:inline-flex;align-items:center;min-height:32px;padding:4px 11px;border:2px solid var(--tinta);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;background:var(--papel)}
 .nav-herramientas a:first-child{background:var(--amarillo)}
 .nav-herramientas a:hover,.nav-herramientas a[aria-current="page"]{background:var(--tinta);color:#fff}
-.nav-secciones{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px 22px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.nav-secciones{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px 22px;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .nav-secciones a{text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}
 .nav-secciones a:hover{color:var(--tinta);border-bottom-color:var(--amarillo)}
 .nav-secciones a.active{border-bottom-color:var(--azul)}
@@ -382,7 +383,7 @@ html,body{overflow-x:clip}
 .section-title{font-weight:800;letter-spacing:-.025em;line-height:1.08;font-size:clamp(30px,3.8vw,46px)}
 .sobre-title,.lineas-title,.lectura-title{font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .footer-cierre{font-weight:800;letter-spacing:-.025em;line-height:1.05}
-.logo-title{font-size:18px;font-weight:800;letter-spacing:-.01em}
+.logo-title{font-size:24px;font-weight:800;letter-spacing:-.01em}
 .section-label,.eyebrow,.nota-eyebrow,.lectura-eyebrow,.lineas-eyebrow,.dim-card-num,.cite-label{color:var(--azul)}
 .section-label{border-top-color:var(--azul);border-top-width:2px;font-size:12px;letter-spacing:.08em}
 
@@ -393,10 +394,10 @@ html,body{overflow-x:clip}
 .hero-cifra-frase{font-weight:400;font-size:18px;line-height:1.5}
 .intro-text p:first-child{font-weight:400}
 
-.nav-secciones{font-size:15px;font-weight:600;letter-spacing:0}
+.nav-secciones{font-size:18px;font-weight:600;letter-spacing:0}
 .nav-secciones a{border-bottom-width:2px}
 .nav-secciones a:hover{border-bottom-color:var(--azul)}
-.nav-herramientas a{border-width:1.5px;text-transform:none;letter-spacing:0;font-size:14px;font-weight:700;background:var(--papel)}
+.nav-herramientas a{border-width:1.5px;text-transform:none;letter-spacing:0;font-size:12px;font-weight:700;background:var(--papel);min-height:30px;padding:4px 10px}
 .nav-herramientas a:first-child{background:var(--papel)}
 .nav-herramientas a[aria-current="page"]{background:var(--azul);color:#fff;border-color:var(--azul)}
 .nav-herramientas a:hover{background:var(--tinte-3);color:var(--tinta);border-color:var(--tinta)}
@@ -533,7 +534,7 @@ html,body{overflow-x:clip}
 .reparto-leyenda strong{color:var(--tinta)}
 @media (max-width:860px){.reparto-barra span{font-size:11px;padding:0 6px}.r-asc,.r-frh,.r-dpc,.r-comp{font-size:0!important}}
 .nav-herramientas{align-items:center}
-.nav-herramientas-rotulo{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--texto-2);margin-right:4px}
+.nav-herramientas-rotulo{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--texto-2);margin-right:4px}
 .nav-herramientas a[aria-current="page"]{background:var(--azul);color:#fff;border-color:var(--azul)}
 .nav-herramientas a:first-child{background:var(--papel)}
 @media (max-width:1199px){.nav-herramientas-rotulo{padding:6px 0;margin:0}}
@@ -744,7 +745,7 @@ h1 em,h2 em,h3 em{font-style:normal}
 .empty{background:var(--tinte-1)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .nav-secciones a[aria-current="page"]{border-bottom-color:var(--amarillo)}
-</style>
+.nav-secciones{order:1}.nav-herramientas{order:2}</style>
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -778,10 +779,10 @@ h1 em,h2 em,h3 em{font-style:normal}
       </div>
       <div class="nav-secciones">
         <a href="index.html">Inicio</a>
-        <a href="index.html#dimensiones">Dimensiones</a>
-        <a href="index.html#pesos">Coeficientes</a>
-        <a href="index.html#investigadores">Investigadores</a>
-        <a href="index.html#faq">Preguntas frecuentes</a>
+        <a href="dimensiones.html">Dimensiones e indicadores</a>
+        <a href="coeficientes.html">Coeficientes</a>
+        <a href="investigadores.html">Investigadores</a>
+        <a href="preguntas-frecuentes.html">Preguntas frecuentes</a>
       </div>
       <div class="nav-autoria">
         <span>Un desarrollo del grupo SUMECO</span>
