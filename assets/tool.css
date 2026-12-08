@@ -682,3 +682,11 @@ html[data-theme="dark"]{--tinte-1:#1b212b;--tinte-2:#1f2731;--tinte-3:#27313f;--
 
 html[data-theme="dark"] .skip-link{background:#0d1420;color:#eef3f8}
 html[data-theme="dark"] .cite-box.on-dark .cite-copy{color:#14181f}
+
+/* ---- Compartir (pie) ---- */
+.compartir{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.2)}
+.compartir-rotulo{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.7);margin-right:4px}
+.compartir-btn{display:inline-flex;align-items:center;gap:7px;font-family:inherit;font-size:14px;font-weight:700;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.45);padding:8px 13px;cursor:pointer;text-decoration:none;line-height:1}
+.compartir-btn:hover,.compartir-btn:focus-visible{background:#fff;color:var(--azul);border-color:#fff}
+.compartir-btn svg{width:16px;height:16px;flex:0 0 auto}
+.compartir-btn.copiado{background:var(--amarillo);color:#14181f;border-color:var(--amarillo)}
