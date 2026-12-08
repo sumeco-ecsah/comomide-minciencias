@@ -34,6 +34,10 @@
 .glosario-lista{display:grid;grid-template-columns:minmax(96px,150px) 1fr;gap:10px 26px;margin:0}
 .glosario-lista dt{font-weight:900;color:var(--tinta);font-variant-numeric:tabular-nums}
 .glosario-lista dd{margin:0;font-size:16px;line-height:1.55;color:var(--tinta-suave)}
+.glosario-lista dt{scroll-margin-top:120px}
+.glosario-lista dt:target{color:var(--azul)}
+.glosario-lista dt:target,.glosario-lista dt:target + dd{background:rgba(240,180,41,.22);border-radius:5px;box-shadow:0 0 0 5px rgba(240,180,41,.22);animation:glosHi 2.4s ease-out 1}
+@keyframes glosHi{0%,55%{background:rgba(240,180,41,.45);box-shadow:0 0 0 5px rgba(240,180,41,.45)}100%{background:transparent;box-shadow:0 0 0 5px transparent}}
 @media(max-width:600px){.glosario-lista{grid-template-columns:1fr;gap:3px 0}.glosario-lista dd{margin-bottom:14px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cómo mide Minciencias", "alternateName": "Cómo mide Minciencias: herramienta para consultar el modelo de medición de grupos e investigadores del SNCTeI", "url": "https://sumeco-ecsah.github.io/comomide-minciencias/", "description": "Herramienta abierta para consultar los 170 productos del modelo de medición de grupos e investigadores de Minciencias (Convocatoria 957 de 2024) y entender cuánto pesa cada uno.", "inLanguage": "es-CO", "applicationCategory": "EducationalApplication", "operatingSystem": "Navegador web", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": "2026-11-23", "author": [{"@type": "Person", "name": "Ángel Saúl Díaz-Téllez", "identifier": "https://orcid.org/0000-0002-5660-4685"}, {"@type": "Person", "name": "Jennifer Mejía-Ríos"}], "creator": {"@type": "Organization", "name": "Grupo de Investigación SUMECO (Sujeto, Mente y Comunidad)"}, "publisher": {"@type": "CollegeOrUniversity", "name": "Universidad Nacional Abierta y a Distancia (UNAD)", "url": "https://www.unad.edu.co/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "COP"}}</script>
@@ -99,62 +103,62 @@
   <div class="glosario-grupo">
     <h3>Dimensiones de producción (5)</h3>
     <dl class="glosario-lista">
-      <dt>GNC</dt><dd>Generación de Nuevo Conocimiento: artículos, libros, capítulos, patentes, variedades vegetales, razas animales y obras de investigación-creación.</dd>
-      <dt>DTI</dt><dd>Desarrollo Tecnológico e Innovación: diseños industriales, software, prototipos, signos distintivos, empresas de base tecnológica y normas técnicas.</dd>
-      <dt>ASC</dt><dd>Apropiación Social del Conocimiento: procesos investigativos con participación activa de comunidades, política pública, cadenas productivas y Centros de Ciencia.</dd>
-      <dt>DPC</dt><dd>Divulgación Pública de la Ciencia: working papers, contenido digital, transmedia, desarrollos web y libros de divulgación.</dd>
-      <dt>FRHCTI</dt><dd>Formación del Recurso Humano en CTeI: dirección de tesis de doctorado, maestría y pregrado, proyectos de investigación y Programa Ondas.</dd>
+      <dt id="g-gnc">GNC</dt><dd>Generación de Nuevo Conocimiento: artículos, libros, capítulos, patentes, variedades vegetales, razas animales y obras de investigación-creación.</dd>
+      <dt id="g-dti">DTI</dt><dd>Desarrollo Tecnológico e Innovación: diseños industriales, software, prototipos, signos distintivos, empresas de base tecnológica y normas técnicas.</dd>
+      <dt id="g-asc">ASC</dt><dd>Apropiación Social del Conocimiento: procesos investigativos con participación activa de comunidades, política pública, cadenas productivas y Centros de Ciencia.</dd>
+      <dt id="g-dpc">DPC</dt><dd>Divulgación Pública de la Ciencia: working papers, contenido digital, transmedia, desarrollos web y libros de divulgación.</dd>
+      <dt id="g-frhcti">FRHCTI</dt><dd>Formación del Recurso Humano en CTeI: dirección de tesis de doctorado, maestría y pregrado, proyectos de investigación y Programa Ondas.</dd>
     </dl>
   </div>
 
   <div class="glosario-grupo">
     <h3>Indicadores complementarios del grupo (2)</h3>
     <dl class="glosario-lista">
-      <dt>COH</dt><dd>Cohesión: coautorías internas entre integrantes del grupo. Mide qué tan integrado trabaja el grupo (aporta 1&nbsp;%).</dd>
-      <dt>COOP</dt><dd>Cooperación: coautorías con investigadores de otros grupos, nacionales e internacionales (aporta 3&nbsp;%).</dd>
+      <dt id="g-coh">COH</dt><dd>Cohesión: coautorías internas entre integrantes del grupo. Mide qué tan integrado trabaja el grupo (aporta 1&nbsp;%).</dd>
+      <dt id="g-coop">COOP</dt><dd>Cooperación: coautorías con investigadores de otros grupos, nacionales e internacionales (aporta 3&nbsp;%).</dd>
     </dl>
   </div>
 
   <div class="glosario-grupo">
     <h3>Niveles de calidad (GNC y DTI)</h3>
     <dl class="glosario-lista">
-      <dt>TOP</dt><dd>Calidad máxima: artículos Q1 y Q2, libros y capítulos A1 y A, patentes A1 y A2. Es el nivel de mayor peso.</dd>
-      <dt>A</dt><dd>Calidad intermedia: artículos Q3 y Q4, libros y capítulos B, patentes A3 y A4.</dd>
-      <dt>B</dt><dd>Calidad básica: artículos calidad D, notas científicas, libros y capítulos C, patentes B.</dd>
+      <dt id="g-top">TOP</dt><dd>Calidad máxima: artículos Q1 y Q2, libros y capítulos A1 y A, patentes A1 y A2. Es el nivel de mayor peso.</dd>
+      <dt id="g-nivel-a">A</dt><dd>Calidad intermedia: artículos Q3 y Q4, libros y capítulos B, patentes A3 y A4.</dd>
+      <dt id="g-nivel-b">B</dt><dd>Calidad básica: artículos calidad D, notas científicas, libros y capítulos C, patentes B.</dd>
     </dl>
   </div>
 
   <div class="glosario-grupo">
     <h3>Cuartiles de revista (artículos)</h3>
     <dl class="glosario-lista">
-      <dt>Q1–Q4</dt><dd>Cuartil de la revista según su posición en el ranking de su categoría: Q1 es el 25&nbsp;% superior y Q4 el 25&nbsp;% inferior. A mayor cuartil, mayor peso del artículo.</dd>
-      <dt>Calidad D</dt><dd>Artículos por fuera de los cuartiles (quedan en nivel B).</dd>
+      <dt id="g-cuartiles">Q1–Q4</dt><dd>Cuartil de la revista según su posición en el ranking de su categoría: Q1 es el 25&nbsp;% superior y Q4 el 25&nbsp;% inferior. A mayor cuartil, mayor peso del artículo.</dd>
+      <dt id="g-calidad-d">Calidad D</dt><dd>Artículos por fuera de los cuartiles (quedan en nivel B).</dd>
     </dl>
   </div>
 
   <div class="glosario-grupo">
     <h3>Categorías de investigador</h3>
     <dl class="glosario-lista">
-      <dt>IE</dt><dd>Investigador Emérito: reconocimiento vitalicio a trayectorias significativas (25&nbsp;% superior del área, evaluado por comité).</dd>
-      <dt>IS</dt><dd>Investigador Sénior.</dd>
-      <dt>I</dt><dd>Investigador Asociado.</dd>
-      <dt>IJ</dt><dd>Investigador Junior.</dd>
-      <dt>ED / EM / EP</dt><dd>Estudiante en formación de doctorado / maestría o especialidad clínica / pregrado, vinculado a un grupo.</dd>
-      <dt>IV</dt><dd>Integrante vinculado: pertenece al grupo pero no cumple aún las condiciones de investigador reconocido.</dd>
+      <dt id="g-ie">IE</dt><dd>Investigador Emérito: reconocimiento vitalicio a trayectorias significativas (25&nbsp;% superior del área, evaluado por comité).</dd>
+      <dt id="g-is">IS</dt><dd>Investigador Sénior.</dd>
+      <dt id="g-cat-i">I</dt><dd>Investigador Asociado.</dd>
+      <dt id="g-ij">IJ</dt><dd>Investigador Junior.</dd>
+      <dt id="g-formacion">ED / EM / EP</dt><dd>Estudiante en formación de doctorado / maestría o especialidad clínica / pregrado, vinculado a un grupo.</dd>
+      <dt id="g-iv">IV</dt><dd>Integrante vinculado: pertenece al grupo pero no cumple aún las condiciones de investigador reconocido.</dd>
     </dl>
   </div>
 
   <div class="glosario-grupo">
     <h3>Instituciones y plataformas</h3>
     <dl class="glosario-lista">
-      <dt>Minciencias</dt><dd>Ministerio de Ciencia, Tecnología e Innovación de Colombia.</dd>
-      <dt>CTeI</dt><dd>Ciencia, Tecnología e Innovación.</dd>
-      <dt>SNCTeI</dt><dd>Sistema Nacional de Ciencia, Tecnología e Innovación.</dd>
-      <dt>GrupLAC</dt><dd>Plataforma donde se registra la hoja de vida del grupo de investigación.</dd>
-      <dt>CvLAC</dt><dd>Currículo del investigador en la plataforma ScienTI.</dd>
-      <dt>ScienTI</dt><dd>Conjunto de plataformas de Minciencias (GrupLAC, CvLAC, InstituLAC).</dd>
-      <dt>UNAD</dt><dd>Universidad Nacional Abierta y a Distancia.</dd>
-      <dt>ECSAH</dt><dd>Escuela de Ciencias Sociales, Artes y Humanidades de la UNAD.</dd>
+      <dt id="g-minciencias">Minciencias</dt><dd>Ministerio de Ciencia, Tecnología e Innovación de Colombia.</dd>
+      <dt id="g-ctei">CTeI</dt><dd>Ciencia, Tecnología e Innovación.</dd>
+      <dt id="g-snctei">SNCTeI</dt><dd>Sistema Nacional de Ciencia, Tecnología e Innovación.</dd>
+      <dt id="g-gruplac">GrupLAC</dt><dd>Plataforma donde se registra la hoja de vida del grupo de investigación.</dd>
+      <dt id="g-cvlac">CvLAC</dt><dd>Currículo del investigador en la plataforma ScienTI.</dd>
+      <dt id="g-scienti">ScienTI</dt><dd>Conjunto de plataformas de Minciencias (GrupLAC, CvLAC, InstituLAC).</dd>
+      <dt id="g-unad">UNAD</dt><dd>Universidad Nacional Abierta y a Distancia.</dd>
+      <dt id="g-ecsah">ECSAH</dt><dd>Escuela de Ciencias Sociales, Artes y Humanidades de la UNAD.</dd>
     </dl>
   </div>
 
@@ -173,7 +177,7 @@
             <div class="footer-brand-sub">Herramienta SUMECO · 2026</div>
           </div>
         </div>
-        <p class="footer-text">Aporte abierto del grupo de investigación SUMECO para entender el modelo de medición de la investigación colombiana. De libre consulta y uso para cualquier grupo de investigación de la UNAD y demás instituciones del <abbr title="Sistema Nacional de Ciencia, Tecnología e Innovación">SNCTeI</abbr>. Se actualiza con cada convocatoria oficial.</p>
+        <p class="footer-text">Aporte abierto del grupo de investigación SUMECO para entender el modelo de medición de la investigación colombiana. De libre consulta y uso para cualquier grupo de investigación de la UNAD y demás instituciones del <a class="termino" href="glosario.html#g-snctei" title="Sistema Nacional de Ciencia, Tecnología e Innovación">SNCTeI</a>. Se actualiza con cada convocatoria oficial.</p>
       </div>
       <div class="footer-col">
         <h4>Fuente oficial</h4>

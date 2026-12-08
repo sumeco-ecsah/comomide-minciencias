@@ -572,3 +572,9 @@ html,body{overflow-x:clip}
 .nav-secciones a[aria-current="page"]{border-bottom-color:var(--amarillo)}
 
 abbr[title]{text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--azul);cursor:help}
+
+.termino{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--azul);cursor:help}
+.termino:hover,.termino:focus{color:var(--azul);text-decoration-style:solid}
+
+.inv-badge a.termino{text-decoration-color:currentColor;text-underline-offset:4px}
+.inv-badge a.termino:hover,.inv-badge a.termino:focus{color:inherit;text-decoration-style:solid}

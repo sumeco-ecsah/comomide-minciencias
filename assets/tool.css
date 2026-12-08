@@ -662,3 +662,6 @@ h1 em,h2 em,h3 em{font-style:normal}
 .nav-secciones a[aria-current="page"]{border-bottom-color:var(--amarillo)}
 .nav-secciones{order:1}.nav-herramientas{order:2}
 abbr[title]{text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--azul);cursor:help}
+
+.termino{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--azul);cursor:help}
+.termino:hover,.termino:focus{color:var(--azul);text-decoration-style:solid}
