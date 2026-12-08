@@ -93,3 +93,5 @@ function filterByDim(dim) {
 })();
 
 document.querySelectorAll('.dim-card[data-dim]').forEach(function(b){b.addEventListener('click',function(){filterByDim(b.getAttribute('data-dim'));});});
+
+(function(){var b=document.querySelector(".tema-toggle");if(!b)return;b.addEventListener("click",function(){var d=document.documentElement;var n=d.getAttribute("data-theme")==="dark"?"light":"dark";d.setAttribute("data-theme",n);try{localStorage.setItem("tema",n);}catch(e){}});})();
