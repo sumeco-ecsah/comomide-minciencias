@@ -116,3 +116,5 @@ document.querySelectorAll('.dim-card[data-dim]').forEach(function(b){b.addEventL
     function fallback(){try{var ta=document.createElement('textarea');ta.value=url;ta.setAttribute('readonly','');ta.style.position='absolute';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);done();}catch(e){}}
   });}
 })();
+
+(function(){var p=document.querySelector('[data-accion="imprimir"]');if(!p)return;p.addEventListener('click',function(){window.print();});})();
